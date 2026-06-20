@@ -1,0 +1,6 @@
+{
+  "name": "Style Studio Booking",
+  "description": "Appointment booking application for a real salon with a complete scheduling flow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
